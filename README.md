@@ -1,6 +1,6 @@
 # Екатерина Дубровина | Ekaterina Dubrovina
 
-**Junior QA Engineer · Manual & API Testing · Python Test Automation**
+**QA Engineer · Manual & API Testing · Python Test Automation**
 
 🟢 Open to work — рассматриваю удалённую работу в QA.
 
