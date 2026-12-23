@@ -38,8 +38,8 @@
 
 ## About me
 
-Junior QA Engineer and Skypro graduate with hands-on experience from training and diploma projects in manual web testing, REST API testing and Python-based test automation.
+QA Engineer and Skypro graduate with hands-on experience from training and diploma projects in manual web testing, REST API testing and Python-based test automation.
 
 My background in non-destructive testing contributes to a systematic approach to defect detection, requirements verification and quality standards.
 
-**Currently seeking remote Junior QA opportunities.**
+**Currently seeking remote QA opportunities.**
